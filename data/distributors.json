@@ -1,9 +1,46 @@
 [
-  { "name": "Biomerieux India pvt Ltd.", "logo": "" },
-  { "name": "MIL Laboratories pvt Ltd.", "logo": "" },
+  {
+    "name": "Biomerieux India pvt Ltd.",
+    "logo": "",
+    "products": [
+      {
+        "name": "Bact/Alert",
+        "text": "Blood culture syster- state-of-the art microbial detection systems and culture media bottles, providing you with a sensitive, fast, reliable and automated alternative to traditional blood culture testing."
+      },
+      {
+        "name": "BIOFIRE®",
+        "text": "syndromic testing solutions deliver accurate results"
+      },
+      {
+        "name": "VIDAS®",
+        "text": "systems and extensive menu of high-quality assays provide best-in-class, on-demand immunoassay testing for emergency and critical care, immunochemistry, and infectious diseases."
+      },
+      {
+        "name": "VITEK® SOLUTIONS",
+        "subtitle": "Comprehensive and Automated ID & AST Solution",
+        "text": "A complete automated offer for identification and antimicrobial susceptibility testing that truly pushes back technology limits to innovate microbiology."
+      }
+    ]
+  },
+  {
+    "name": "MIL Laboratories pvt Ltd.",
+    "logo": "",
+    "products": [
+      { "name": "Advanced Wound Care Products" },
+      { "name": "Disinfectants" },
+      { "name": "Absorbable Haemostat" }
+    ]
+  },
   { "name": "Hanshik Healthcare", "logo": "" },
   { "name": "Harsoria Medical Pvt.Ltd.", "logo": "" },
-  { "name": "Entrust", "logo": "" },
+  {
+    "name": "Entrust",
+    "logo": "",
+    "products": [
+      { "name": "Patient ID solution" },
+      { "name": "ID Printer and ribbons" }
+    ]
+  },
   { "name": "Force ID", "logo": "" },
   { "name": "Hemant Surgical Industries Ltd", "logo": "" }
 ]
