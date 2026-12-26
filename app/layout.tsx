@@ -1,34 +1,24 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Red_Hat_Display, Red_Hat_Text } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
+const heading = Red_Hat_Display({ variable: "--font-heading", subsets: ["latin"] });
+const text = Red_Hat_Text({ variable: "--font-text", subsets: ["latin"] });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const title = "Nidhi Life Care - G. S. Kamath";
+const description =
+  "To be recognized as a leading healthcare service provider, setting benchmarks for excellence and innovation in the industry while positively impacting communities through our products and unmatched services.";
 
 export const metadata: Metadata = {
-  title: "Nidhi Life Care - G. S. Kamath",
-  description: "To be recognized as a leading healthcare service provider, setting benchmarks for excellence and innovation in the industry while positively impacting communities through our products and unmatched services.",
+  title,
+  description,
+  openGraph: { title, description, siteName: "Nidhi Life Care", type: "website", locale: "en_IN" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+    <html lang="en" className={`${heading.variable} ${text.variable}`}>
+      <body className="antialiased">{children}</body>
     </html>
   );
 }

@@ -1,76 +1,54 @@
 @import "tailwindcss";
 
-/* Color Variables from our color configuration */
-:root {
-  /* Brand Colors */
-  --color-logo-maroon: #800020;
-  --color-logo-maroon-light: #A0002C;
-  --color-logo-maroon-dark: #600018;
-
-  --color-business-dark-blue: #003366;
-  --color-business-dark-blue-light: #004080;
-  --color-business-dark-blue-dark: #002244;
-
-  /* Medical Theme Colors */
-  --color-medical-white: #FFFFFF;
-  --color-medical-light-gray: #F5F5F5;
-  --color-medical-medium-gray: #E0E0E0;
-  --color-medical-dark-gray: #4A4A4A;
-  --color-medical-accent: #0088CC;
-  --color-medical-accent-light: #E6F5FB;
-
-  /* Text Colors */
-  --color-text-primary: #1A1A1A;
-  --color-text-secondary: #666666;
-  --color-text-light: #999999;
-
-  /* Background Colors */
-  --color-bg-primary: #FFFFFF;
-  --color-bg-secondary: #F8F9FA;
-  --color-bg-accent: #E6F5FB;
-
-  /* Default theme variables */
-  --background: #ffffff;
-  --foreground: #1A1A1A;
+/* Site colours: change them here and every section follows. */
+@theme {
+  --color-maroon: #800020;
+  --color-maroon-dark: #600018;
+  --color-navy: #003366;
+  --color-navy-dark: #002244;
+  --color-sky: #cfeaf7;
+  --color-ink: #1a1a1a;
+  --color-muted: #555b63;
+  --color-line: #d5dae0;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-text), system-ui, sans-serif;
+  --font-display: var(--font-heading), system-ui, sans-serif;
 }
 
-/* Remove dark mode for professional medical website */
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-/* Smooth scrolling for anchor links */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
-/* Custom scrollbar for webkit browsers */
-::-webkit-scrollbar {
-  width: 10px;
+body {
+  background: #fff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
 }
 
-::-webkit-scrollbar-track {
-  background: var(--color-medical-light-gray);
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  text-wrap: balance;
 }
 
-::-webkit-scrollbar-thumb {
-  background: var(--color-business-dark-blue);
-  border-radius: 5px;
+:focus-visible {
+  outline: 3px solid #0088cc;
+  outline-offset: 3px;
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: var(--color-logo-maroon);
+@utility wrap {
+  width: 100%;
+  max-width: 77.5rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 5vw, 3rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
